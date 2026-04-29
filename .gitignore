@@ -1,0 +1,21 @@
+# R metadata
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+
+# Temporary files
+*.RDataTmp
+__pycache__/
+
+# Output files
+*.sav
+*.xlsx
+*.png
+*.tiff
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
